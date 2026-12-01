@@ -13,7 +13,7 @@ const formHeading = document.getElementById("formHeading");
 let expenses = [];
 let editingExpenseId = null;
 
-const categoryIcons = {
+const   categoryIcons = {
   Food: "bi-cup-hot",
   Travel: "bi-car-front",
   Shopping: "bi-bag",
